@@ -1,70 +1,116 @@
-<div align="center">
+<!-- ===================== HEADER ===================== --> <div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=230&section=header&text=Parth%20Badgujar&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20%26%20Data%20Science%20%7C%20Machine%20Learning%20%7C%20Full%20Stack&descAlignY=58&descSize=20" width="100%"/>
 
 Typing SVG
 
-</div>
-👨‍💻 About Me
-🎓 B.Tech student in Artificial Intelligence & Data Science at CSMSS Chh. Shahu College of Engineering
-🤖 Focused on machine learning and data science: building and honestly evaluating models in Python
-🌐 Working knowledge of full-stack development (React, Next.js, Node.js, MongoDB)
-💼 Interning at VishX Technologies (web development) and Skill Nex Gen (CareerSaathi)
-🏆 Hackathon participant: Smart India Hackathon, Razorpay, FinTech, MSME Idea and Seva Innovation
-🌱 Currently learning backend development and advanced ML techniques
-🛠 Tech Stack
-<p align="left"> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/Firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=black"/> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/> </p>
-🚀 Featured Projects
-🛡️ AI-Adaptive Honeypot for Network Deception and Threat Intelligence
+<a href="https://in.linkedin.com/in/parth-badgujar-012b772b8"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a> <a href="mailto:parthbadgujar1@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a> <a href="https://parthbadgujar1.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-00F7FF?style=for-the-badge&logo=googlechrome&logoColor=black"/></a> <a href="https://vishxtechnologies.online"><img src="https://img.shields.io/badge/VishX-Live-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 
-A honeypot sensor (fake SSH server, fake web app and nine bait services) that scores attackers with 13 rule classes, Random Forest models trained on CIC-IDS2017 and UNSW-NB15, and a behaviour model (Random Forest + Isolation Forest). A UCB1 policy adapts the decoy, with guarded firewall blocking, MITRE ATT&CK mapping and STIX 2.1 export.
+</div> <br/> <!-- ===================== ABOUT ===================== -->
+🧬 whoami
+python
+class Parth:
+    name       = "Parth Mahendra Badgujar"
+    degree     = "B.Tech, Artificial Intelligence & Data Science"
+    college    = "CSMSS Chh. Shahu College of Engineering"
+    cgpa       = "7.77 / 10 (up to Sem 4)"
+    priority   = ["Machine Learning", "Data Science", "Python"]
+    also       = ["Full Stack (React / Next.js / Node.js)", "Cybersecurity"]
+    interning  = ["VishX Technologies", "Skill Nex Gen (CareerSaathi)"]
+    learning   = ["Advanced ML", "Backend Engineering"]
+    philosophy = "If the validation leaks, the score is a lie."
+<br/> <!-- ===================== STACK ===================== -->
+🛠 Tech Arsenal
+<div align="center">
 
-📊 F1 0.9998 (CIC-IDS2017 port scan) and 0.9658 (UNSW-NB15 reconnaissance) with leakage-controlled splits
-📈 Behaviour model raised session recall from 80.0% to 93.3%
-✅ 82 automated tests · 🛠 Python, scikit-learn, FastAPI, React
+🤖 AI / ML & Data
+
+<img src="https://skillicons.dev/icons?i=python,sklearn,pandas,numpy,fastapi&theme=dark"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+
+🌐 Web & Backend
+
+<img src="https://skillicons.dev/icons?i=js,react,nextjs,nodejs,java&theme=dark"/>
+
+🗄 Databases & Tools
+
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,firebase,git,github,arduino&theme=dark"/> </div> <br/> <!-- ===================== FLAGSHIP ===================== -->
+🛡️ Flagship Project: AI-Adaptive Honeypot
+
+A decoy that detects, profiles and adapts to every attacker, then shares what it learns as threat intelligence.
+
+persona feedback
+Attacker
+Decoys: SSH, Web, 9 baitservices
+Event record
+13 rule classes
+Random Forest models
+Behaviour model: RF +Isolation Forest
+Score fusion
+UCB1 adaptive decoy
+Guarded firewall block
+ATT&CK mapping + STIX2.1
+
+Show Image Show Image Show Image Show Image
+
+🧪 Models re-evaluated with de-duplicated, leakage-controlled splits
+🐢 Behaviour model caught 200 of 300 low-and-slow attacks that rules alone missed
+🎯 UCB1 decoy persona learning: +68% attacker interactions (simulation)
+🛠 Python · scikit-learn · FastAPI · React · SQLite
+<br/> <!-- ===================== PROJECT CARDS ===================== -->
+🚀 More Projects
+<table> <tr> <td width="50%" valign="top">
 🏗️ Fly-Ash Concrete Strength Prediction
 
-End-to-end ML pipeline predicting 28-day compressive strength from mix proportions, comparing six regression models on 112 verified mixes with group-aware splits and nested cross-validation. Final ANN/MLP: R² 0.856, MAE 3.49 MPa on unseen rows.
+End-to-end ML pipeline: validation, EDA, tuning and six regression models on 112 verified mixes, with group-aware splits + nested CV so repeated mixes never leak.
 
-🛠 Python, Pandas, NumPy, scikit-learn, Streamlit
+Show Image Show Image
 
-🌐 Campus Connect (VishX Technologies, prototype)
+🛠 Python · Pandas · NumPy · scikit-learn · Streamlit
 
-Multi-role community platform with feed, real-time chat, spaces and events, and role-based access for students, faculty, industry experts, moderators and admins.
+</td> <td width="50%" valign="top">
+🌐 Campus Connect
 
-🛠 Next.js, React, Fastify, MongoDB 🔗 Repository: https://github.com/Parthbadgujar1/Campus_Connect
+One community for everyone: feed, real-time chat, spaces and events, with role-based access for students, faculty, industry experts, moderators and admins. (VishX, prototype)
 
-☀️ Dual-Axis Solar Tracker (team project)
+🛠 Next.js · React · Fastify · MongoDB
 
-Functional prototype that rotates a solar panel along both axes toward the brightest light using LDR sensors and two servo motors.
+🔗 Repository
 
-🛠 Arduino Nano, LDR sensors, servo motors
+</td> </tr> <tr> <td width="50%" valign="top">
+☀️ Dual-Axis Solar Tracker
 
-🧠 Neural Nexus (Smart India Hackathon)
+Team-built functional prototype that rotates a solar panel along both axes toward the brightest light.
 
-AI-powered modern web application built using Next.js and Firebase.
+🛠 Arduino Nano · LDR sensors · Servo motors
 
-🔗 Repository: https://github.com/Parthbadgujar1/Neural-Nexus
+</td> <td width="50%" valign="top">
+🧠 Neural Nexus
 
+AI-powered modern web application built for the Smart India Hackathon.
+
+🛠 Next.js · Firebase
+
+🔗 Repository
+
+</td> </tr> </table> <br/> <!-- ===================== EXPERIENCE ===================== -->
 💼 Experience
-Web Development Intern, VishX Technologies (Aug 2026 – Nov 2026): official website vishxtechnologies.online, client websites and Campus Connect
-Software Development Intern, Skill Nex Gen (Aug 2026 – Present): CareerSaathi, an AI-powered career platform for students (React, Node.js, MongoDB)
-🏆 Achievements
-🥇 Smart India Hackathon (Neural Nexus, TeraShield, SolveSphere)
-💳 FinTech Hackathon (MuleRing) · Razorpay Hackathon (Revenue Pulse)
-🏛️ MSME Idea Hackathon · Seva Innovation
-📜 Certifications: Python (GeeksforGeeks), Agentic AI (Progression School), E-Commerce Platform (Scaler Masterclass)
+🏢 Company	🎯 Role	📅 Period	🔧 Work
+VishX Technologies	Web Development Intern	Aug 2026 – Nov 2026	Official website, client websites, Campus Connect
+Skill Nex Gen	Software Development Intern	Aug 2026 – Present	CareerSaathi: AI-powered career platform (React, Node.js, MongoDB)
+<br/> <!-- ===================== HACKATHONS ===================== -->
+🏆 Hackathon Journey
+Hackathon	What I built
+🇮🇳 Smart India Hackathon	Neural Nexus · TeraShield · SolveSphere
+💳 FinTech Hackathon	MuleRing
+💸 Razorpay Hackathon	Revenue Pulse
+🏛️ MSME Idea Hackathon	Participant
+🤝 Seva Innovation	Participant
+<details> <summary><b>📜 Certifications & community</b></summary> <br/>
+🐍 Python: GeeksforGeeks
+🤖 Agentic AI: Progression School
+🛒 E-Commerce Platform: Scaler Masterclass
 💡 ISTE Student Member (2025–2029)
 🎯 Organized CodeIgnite 1.0 Coding Competition
-📈 GitHub Stats
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=Parthbadgujar1&show_icons=true&theme=tokyonight" /> </p> <p align="center"> <img src="https://streak-stats.demolab.com/?user=Parthbadgujar1&theme=tokyonight" /> </p> <p align="center"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Parthbadgujar1&layout=compact&theme=tokyonight" /> </p>
-📊 Contribution Graph
-
-Parth's github activity graph
-
-🌐 Connect With Me
-🔗 LinkedIn: Parth Badgujar
-📧 Email: parthbadgujar1@gmail.com
-🌍 Portfolio: https://parthbadgujar1.github.io/Portfolio/
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=Parthbadgujar1&label=Profile%20views&color=0e75b6&style=flat" alt="Parthbadgujar1" /> </p>
-<div align="center">
+</details> <br/> <!-- ===================== STATS ===================== -->
+📈 GitHub Analytics
+<div align="center"> <img height="170" src="https://github-readme-stats.vercel.app/api?username=Parthbadgujar1&show_icons=true&theme=tokyonight&hide_border=true"/> <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Parthbadgujar1&layout=compact&theme=tokyonight&hide_border=true"/> <img src="https://streak-stats.demolab.com/?user=Parthbadgujar1&theme=tokyonight&hide_border=true"/> <img src="https://github-readme-activity-graph.vercel.app/graph?username=Parthbadgujar1&theme=tokyo-night&hide_border=true" width="95%"/> </div> <br/> <!-- ===================== FOOTER ===================== --> <div align="center">
 🚀 "Building Technology That Creates Impact"
-</div>
+<img src="https://komarev.com/ghpvc/?username=Parthbadgujar1&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/> <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=120&section=footer" width="100%"/> </div>
